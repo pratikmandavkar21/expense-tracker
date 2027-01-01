@@ -1,2 +1,16 @@
-# expense-tracker
-A lightweight Python CLI expense tracker that records spending to CSV and prints category-wise summaries using only the standard library
+# Expense Tracker
+
+A command line app to record spending and see totals by category.
+
+## Features
+- Add expenses
+- Saves to a CSV file
+- Category-wise summary
+
+## Tech
+Python 3 (standard library only)
+
+## Run
+```
+python main.py
+```
